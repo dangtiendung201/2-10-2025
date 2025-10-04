@@ -1,0 +1,165 @@
+@media(min-width: 1536px) {
+    .container {
+        max-width: 1236px !important;
+    }
+}
+
+@media(min-width: 1280px) {
+    .container {
+        max-width: 1236px !important;
+    }
+}
+
+.hd-container {
+    max-width: 1286px;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1236px;
+}
+
+
+:root {
+    --main-color: #9f9f9f;
+    --primary-color: rgba(58, 58, 58, 1);
+    --secondary-color: rgba(159, 159, 159, 1);
+    --three-color: rgba(217, 217, 217, 1);
+    --four-color: rgba(36, 36, 36, 1);
+    --primary-font: 'Poppins, sans-serif';
+    --secondary-font: 'Montserrat, sans-serif';
+    color: var(--main-color);
+    font-family: var(--primary-font);
+    font-size: 16px;
+}
+
+.poppins {
+    font-family: var(--primary-font);
+}
+
+.montserrat {
+    font-family: var(--secondary-font);
+}
+
+.banner {
+    background-image: url(../images/banner.jpg);
+    background-size: cover;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-top: 153px;
+    padding-bottom: 121px;
+}
+
+.btn-banner {
+    background-color: #B88E2F;
+    padding: 25px 72px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    display: inline-block;
+}
+
+.banner-text {
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+    /* thêm shadow */
+    background-color: #FFF3E3;
+    border-radius: 4px;
+    padding: 62px 43px 37px 39px;
+    margin-right: 60px;
+}
+
+.discount {
+    position: absolute;
+    top: -270px;
+    right: 36px;
+    padding: 12px 5px
+}
+
+.list-products span:last-child {
+    padding: 12px 8px
+}
+
+.btn-show {
+    padding: 12px 78px;
+    border: 2px solid #B88E2F;
+    background-color: #FFFFFF;
+    color: #B88E2F;
+}
+
+.inner-peach {
+    background-color: #FCF8F3;
+    padding-left: 100px;
+}
+
+.bed-room-1 {
+    position: relative;
+    background-image: url(../images/bedroom/bedroom-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 404px;
+    height: 582px;
+}
+
+.bed-room {
+    padding: 44px 0;
+}
+
+.bed-room-2 {
+    background-image: url(../images/bedroom/bedroom-2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 372px;
+    height: 486px;
+}
+
+.btn-explore-more {
+    padding: 12px 36px;
+    background-color: #B88E2F;
+    color: #fff;
+}
+
+.inner-peach-text {
+    position: absolute;
+    bottom: 45px;
+    left: 25px;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    align-items: center;
+}
+
+.inner-peace-text p {
+    font-size: 14px;
+    color: #616161;
+    margin: 0;
+}
+
+.inner-peace-text h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 4px 0 0;
+    color: #000;
+}
+
+.inner-peace-text a {
+    background-color: #B88E2F;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.bed-room-1 a{
+    padding: 12px;
+    background-color: #B88E2F;
+    bottom: 44px;
+    right: 114px;
+}
